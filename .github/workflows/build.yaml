@@ -3,6 +3,8 @@ run-name: ${{ github.actor }} triggered module build
 on:
   workflow_dispatch: # allow to run from Github web UI
   push: # see https://docs.github.com/en/actions/using-workflows/triggering-a-workflow#using-a-single-event
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
